@@ -1,0 +1,15 @@
+{
+  "semantic": {
+    "typography": {
+      "page-title":     { "$type": "typography", "$value": "{font-style.heading-1}",  "$description": "Main page title (h1)" },
+      "section-title":  { "$type": "typography", "$value": "{font-style.heading-2}",  "$description": "Section heading (h2)" },
+      "card-title":     { "$type": "typography", "$value": "{font-style.heading-4}",  "$description": "Card / widget title" },
+      "body":           { "$type": "typography", "$value": "{font-style.body-base}",  "$description": "Default body text" },
+      "body-secondary": { "$type": "typography", "$value": "{font-style.body-sm}",   "$description": "Secondary / supporting text" },
+      "caption":        { "$type": "typography", "$value": "{font-style.body-xs}",   "$description": "Caption / footnote" },
+      "button":         { "$type": "typography", "$value": "{font-style.label-base}", "$description": "Button label" },
+      "input":          { "$type": "typography", "$value": "{font-style.body-base}",  "$description": "Input field text" },
+      "code":           { "$type": "typography", "$value": "{font-style.code-base}",  "$description": "Inline code" }
+    }
+  }
+}

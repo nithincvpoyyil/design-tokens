@@ -1,0 +1,11 @@
+{
+  "semantic": {
+    "elevation": {
+      "card":    { "$type": "shadow", "$value": "{elevation.sm}",  "$description": "Card component shadow" },
+      "dropdown":{ "$type": "shadow", "$value": "{elevation.md}",  "$description": "Dropdown / popover shadow" },
+      "modal":   { "$type": "shadow", "$value": "{elevation.lg}",  "$description": "Modal dialog shadow" },
+      "toast":   { "$type": "shadow", "$value": "{elevation.xl}",  "$description": "Toast notification shadow" },
+      "overlay": { "$type": "shadow", "$value": "{elevation.2xl}", "$description": "Full-screen overlay shadow" }
+    }
+  }
+}

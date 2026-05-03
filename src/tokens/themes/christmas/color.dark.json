@@ -1,0 +1,58 @@
+{
+  "semantic": {
+    "color": {
+      "bg": {
+        "default":   { "$type": "color", "$value": "{color.gray.950}" },
+        "subtle":    { "$type": "color", "$value": "{color.gray.900}" },
+        "muted":     { "$type": "color", "$value": "{color.gray.800}" },
+        "overlay":   { "$type": "color", "$value": "{color.gray.700}" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.50}" }
+      },
+      "surface": {
+        "default":   { "$type": "color", "$value": "{color.gray.900}" },
+        "raised":    { "$type": "color", "$value": "{color.gray.800}" },
+        "overlay":   { "$type": "color", "$value": "{color.gray.700}" },
+        "sunken":    { "$type": "color", "$value": "{color.gray.950}" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.100}" }
+      },
+      "text": {
+        "default":   { "$type": "color", "$value": "{color.gray.50}" },
+        "secondary": { "$type": "color", "$value": "{color.gray.300}" },
+        "muted":     { "$type": "color", "$value": "{color.gray.500}" },
+        "inverted":  { "$type": "color", "$value": "{color.gray.900}" },
+        "link":      { "$type": "color", "$value": "{color.error.400}", "$description": "Christmas red link (dark)" },
+        "link-hover":{ "$type": "color", "$value": "{color.error.400}", "$description": "Christmas red link hover (dark)" }
+      },
+      "border": {
+        "default":   { "$type": "color", "$value": "{color.gray.700}" },
+        "strong":    { "$type": "color", "$value": "{color.gray.500}" },
+        "focus":     { "$type": "color", "$value": "{color.error.400}", "$description": "Christmas red focus ring (dark)" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.200}" }
+      },
+      "action": {
+        "primary":          { "$type": "color", "$value": "{color.error.500}", "$description": "Christmas red primary (dark)" },
+        "primary-hover":    { "$type": "color", "$value": "{color.error.400}" },
+        "primary-active":   { "$type": "color", "$value": "{color.error.400}" },
+        "primary-subtle":   { "$type": "color", "$value": "{color.error.900}" },
+        "primary-text":     { "$type": "color", "$value": "{color.white}" },
+        "secondary":        { "$type": "color", "$value": "{color.success.900}", "$description": "Holly green secondary (dark)" },
+        "secondary-hover":  { "$type": "color", "$value": "{color.success.700}" },
+        "secondary-text":   { "$type": "color", "$value": "{color.success.50}" }
+      },
+      "feedback": {
+        "error":          { "$type": "color", "$value": "{color.error.400}" },
+        "error-bg":       { "$type": "color", "$value": "{color.error.900}" },
+        "error-text":     { "$type": "color", "$value": "{color.error.400}" },
+        "warning":        { "$type": "color", "$value": "{color.warning.400}" },
+        "warning-bg":     { "$type": "color", "$value": "{color.warning.900}" },
+        "warning-text":   { "$type": "color", "$value": "{color.warning.400}" },
+        "success":        { "$type": "color", "$value": "{color.success.400}" },
+        "success-bg":     { "$type": "color", "$value": "{color.success.900}" },
+        "success-text":   { "$type": "color", "$value": "{color.success.400}" },
+        "info":           { "$type": "color", "$value": "{color.info.400}" },
+        "info-bg":        { "$type": "color", "$value": "{color.info.900}" },
+        "info-text":      { "$type": "color", "$value": "{color.info.400}" }
+      }
+    }
+  }
+}

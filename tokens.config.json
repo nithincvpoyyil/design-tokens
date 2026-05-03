@@ -1,0 +1,9 @@
+{
+  "prefix": "ds",
+  "tokensDir": "src/tokens",
+  "outputDir": "tokens-dist",
+  "themes": [
+    { "name": "brand-default", "isDefault": true, "label": "Brand Default" },
+    { "name": "christmas", "label": "Christmas" }
+  ]
+}

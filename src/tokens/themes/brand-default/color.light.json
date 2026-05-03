@@ -1,0 +1,58 @@
+{
+  "semantic": {
+    "color": {
+      "bg": {
+        "default":   { "$type": "color", "$value": "{color.white}",     "$description": "Page / app background" },
+        "subtle":    { "$type": "color", "$value": "{color.gray.50}",   "$description": "Slightly off-white background" },
+        "muted":     { "$type": "color", "$value": "{color.gray.100}",  "$description": "Muted section background" },
+        "overlay":   { "$type": "color", "$value": "{color.gray.200}",  "$description": "Hover / overlay tint" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.900}",  "$description": "Inverted background (dark on light theme)" }
+      },
+      "surface": {
+        "default":   { "$type": "color", "$value": "{color.white}",    "$description": "Card / panel surface" },
+        "raised":    { "$type": "color", "$value": "{color.gray.50}",  "$description": "Elevated surface (modals, dropdowns)" },
+        "overlay":   { "$type": "color", "$value": "{color.gray.100}", "$description": "Overlay surface" },
+        "sunken":    { "$type": "color", "$value": "{color.gray.200}", "$description": "Inset / sunken surface" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.800}", "$description": "Inverted surface" }
+      },
+      "text": {
+        "default":   { "$type": "color", "$value": "{color.gray.900}", "$description": "Primary body text" },
+        "secondary": { "$type": "color", "$value": "{color.gray.600}", "$description": "Secondary / supporting text" },
+        "muted":     { "$type": "color", "$value": "{color.gray.400}", "$description": "Placeholder / disabled text" },
+        "inverted":  { "$type": "color", "$value": "{color.white}",    "$description": "Text on dark backgrounds" },
+        "link":      { "$type": "color", "$value": "{color.brand.600}", "$description": "Hyperlink color" },
+        "link-hover":{ "$type": "color", "$value": "{color.brand.700}", "$description": "Hyperlink hover color" }
+      },
+      "border": {
+        "default":   { "$type": "color", "$value": "{color.gray.200}", "$description": "Default border" },
+        "strong":    { "$type": "color", "$value": "{color.gray.400}", "$description": "Stronger border for emphasis" },
+        "focus":     { "$type": "color", "$value": "{color.brand.500}", "$description": "Focus ring color" },
+        "inverse":   { "$type": "color", "$value": "{color.gray.700}", "$description": "Border on dark backgrounds" }
+      },
+      "action": {
+        "primary":          { "$type": "color", "$value": "{color.brand.600}", "$description": "Primary action / button" },
+        "primary-hover":    { "$type": "color", "$value": "{color.brand.700}", "$description": "Primary action hover" },
+        "primary-active":   { "$type": "color", "$value": "{color.brand.800}", "$description": "Primary action pressed" },
+        "primary-subtle":   { "$type": "color", "$value": "{color.brand.50}",  "$description": "Subtle primary background" },
+        "primary-text":     { "$type": "color", "$value": "{color.white}",     "$description": "Text on primary action" },
+        "secondary":        { "$type": "color", "$value": "{color.gray.100}",  "$description": "Secondary button" },
+        "secondary-hover":  { "$type": "color", "$value": "{color.gray.200}",  "$description": "Secondary button hover" },
+        "secondary-text":   { "$type": "color", "$value": "{color.gray.900}",  "$description": "Text on secondary action" }
+      },
+      "feedback": {
+        "error":          { "$type": "color", "$value": "{color.error.500}", "$description": "Error / destructive" },
+        "error-bg":       { "$type": "color", "$value": "{color.error.50}",  "$description": "Error background tint" },
+        "error-text":     { "$type": "color", "$value": "{color.error.700}", "$description": "Error text" },
+        "warning":        { "$type": "color", "$value": "{color.warning.500}" },
+        "warning-bg":     { "$type": "color", "$value": "{color.warning.50}" },
+        "warning-text":   { "$type": "color", "$value": "{color.warning.700}" },
+        "success":        { "$type": "color", "$value": "{color.success.500}" },
+        "success-bg":     { "$type": "color", "$value": "{color.success.50}" },
+        "success-text":   { "$type": "color", "$value": "{color.success.700}" },
+        "info":           { "$type": "color", "$value": "{color.info.500}" },
+        "info-bg":        { "$type": "color", "$value": "{color.info.50}" },
+        "info-text":      { "$type": "color", "$value": "{color.info.700}" }
+      }
+    }
+  }
+}

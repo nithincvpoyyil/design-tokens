@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src"
+  },
+  "exclude": [
+    "src/tokens/**",
+    "src/preview/**",
+    "src/lint/lint.ts",
+    "node_modules",
+    "dist",
+    "tokens-dist"
+  ]
+}

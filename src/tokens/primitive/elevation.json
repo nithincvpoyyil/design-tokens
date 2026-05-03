@@ -1,0 +1,44 @@
+{
+  "elevation": {
+    "none": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "0", "blur": "0", "spread": "0", "color": "transparent" },
+      "$description": "No shadow"
+    },
+    "xs": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "1px", "blur": "2px", "spread": "0", "color": "rgba(0,0,0,0.05)" },
+      "$description": "Subtle shadow for inputs and cards"
+    },
+    "sm": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "1px", "blur": "3px", "spread": "0", "color": "rgba(0,0,0,0.1)" },
+      "$description": "Small shadow"
+    },
+    "md": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "4px", "blur": "6px", "spread": "-1px", "color": "rgba(0,0,0,0.1)" },
+      "$description": "Medium shadow for dropdowns"
+    },
+    "lg": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "10px", "blur": "15px", "spread": "-3px", "color": "rgba(0,0,0,0.1)" },
+      "$description": "Large shadow for modals"
+    },
+    "xl": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "20px", "blur": "25px", "spread": "-5px", "color": "rgba(0,0,0,0.1)" },
+      "$description": "Extra large shadow"
+    },
+    "2xl": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "25px", "blur": "50px", "spread": "-12px", "color": "rgba(0,0,0,0.25)" },
+      "$description": "Dramatic shadow for overlays"
+    },
+    "inner": {
+      "$type": "shadow",
+      "$value": { "offsetX": "0", "offsetY": "2px", "blur": "4px", "spread": "0", "color": "rgba(0,0,0,0.06)", "inset": true },
+      "$description": "Inset shadow for inputs"
+    }
+  }
+}

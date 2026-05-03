@@ -1,0 +1,37 @@
+{
+  "name": "@company/design-tokens",
+  "version": "0.1.0",
+  "description": "Design tokens — CSS variables, Sass, TypeScript, and Tailwind v4 config",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./css/base": "./tokens-dist/css/base.css",
+    "./css/theme/*": "./tokens-dist/css/themes/*.css",
+    "./sass": "./tokens-dist/sass/_tokens.scss",
+    "./typescript": "./tokens-dist/typescript/tokens.js",
+    "./tailwind": "./tokens-dist/tailwind/tailwind.config.css"
+  },
+  "files": [
+    "dist/",
+    "tokens-dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsx src/build/build.ts",
+    "lint:tokens": "tsx src/lint/lint.ts",
+    "type-check": "tsc --noEmit",
+    "compile": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run lint:tokens && npm run type-check && npm run compile && npm run build",
+    "dev": "tsx --watch src/build/build.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "style-dictionary": "^4.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "zod": "^3.24.0"
+  }
+}
